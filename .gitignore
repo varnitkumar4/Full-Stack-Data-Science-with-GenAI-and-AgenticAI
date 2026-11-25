@@ -1,19 +1,19 @@
-# Virtual Environments
-venv/
-gensim_env/
-.venv/
-env/
 
-# Python Cache
-__pycache__/
+# All virtual environments
+**/venv/
+**/.venv/
+**/env/
+**/gensim_env/
+**/AI_Environment/
+
+# Generated runs and experiments
+**/runs/
+**/mlruns/
+
+# Python cache
+**/__pycache__/
 *.pyc
-*.pyo
 
-# Jupyter Cache
-.ipynb_checkpoints/
-
-# VS Code
-.vscode/
-
-# Logs
-*.log
+# MLflow database
+**/mlflow.db
+**/mlflow.db-journal

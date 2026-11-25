@@ -1,0 +1,138 @@
+
+# ==================================================
+# CORE PYTHON / UTILITIES
+# ==================================================
+numpy
+pandas
+scipy
+joblib
+tqdm
+python-dotenv
+pyyaml
+requests
+httpx
+pydantic
+pydantic-settings
+tenacity
+
+# ==================================================
+# PYTORCH + CUDA
+# Already installed separately with CUDA 13.0
+# ==================================================
+# torch
+# torchvision
+# torchaudio
+
+# ==================================================
+# HUGGING FACE / TRANSFORMERS
+# ==================================================
+transformers
+datasets
+tokenizers
+sentencepiece
+huggingface-hub
+safetensors
+accelerate
+sentence-transformers
+tiktoken
+einops
+
+# ==================================================
+# LLM FINE-TUNING
+# ==================================================
+peft
+trl
+
+# ==================================================
+# GENERATIVE AI / LLM PROVIDERS
+# ==================================================
+openai
+mistralai
+google-genai
+anthropic
+groq
+ollama
+# litellm
+instructor
+
+# ==================================================
+# LANGCHAIN ECOSYSTEM
+# ==================================================
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-openai
+langchain-mistralai
+langchain-google-genai
+langchain-huggingface
+langchain-ollama
+langchain-groq
+langchain-anthropic
+langgraph
+langsmith
+
+# ==================================================
+# AGENTIC AI / MULTI-AGENT / MCP
+# ==================================================
+langchain-mcp-adapters
+mcp
+pydantic-ai
+
+# ==================================================
+# RAG / DOCUMENT PROCESSING
+# ==================================================
+llama-index
+pypdf
+pymupdf
+beautifulsoup4
+docx2txt
+arxiv
+rank-bm25
+chonkie
+
+# ==================================================
+# VECTOR DATABASES
+# ==================================================
+chromadb
+faiss-cpu
+qdrant-client
+pinecone
+
+# ==================================================
+# AI SEARCH / AGENT TOOLS
+# ==================================================
+tavily-python
+ddgs
+wikipedia
+
+# ==================================================
+# RAG / LLM EVALUATION
+# ==================================================
+ragas
+deepeval
+langfuse
+
+# ==================================================
+# API / WEB APP / DEPLOYMENT
+# ==================================================
+fastapi
+uvicorn
+python-multipart
+streamlit
+gradio
+websockets
+sse-starlette
+slowapi
+
+# ==================================================
+# NOTEBOOKS
+# ==================================================
+jupyter
+ipykernel
+
+# ==================================================
+# TESTING / CODE QUALITY
+# ==================================================
+pytest
+black
