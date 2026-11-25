@@ -1,19 +1,93 @@
 
-# All virtual environments
+# ==========================================
+# 1. Python Virtual Environments
+# ==========================================
+venv/
+.venv/
+env/
+ENV/
 **/venv/
 **/.venv/
 **/env/
 **/gensim_env/
 **/AI_Environment/
+**/python_env/
 
-# Generated runs and experiments
-**/runs/
-**/mlruns/
-
-# Python cache
+# ==========================================
+# 2. Python Cache Files
+# ==========================================
+__pycache__/
 **/__pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
-# MLflow database
+# ==========================================
+# 3. Jupyter Notebook
+# ==========================================
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# ==========================================
+# 4. Environment Variables & Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+secrets/
+**/secrets/
+
+# ==========================================
+# 5. MLflow Generated Files
+# ==========================================
+mlruns/
+**/mlruns/
+mlartifacts/
+**/mlartifacts/
+mlflow.db
+mlflow.db-journal
 **/mlflow.db
 **/mlflow.db-journal
+
+# ==========================================
+# 6. Generated Artifacts & Experiments
+# ==========================================
+runs/
+**/runs/
+artifacts/
+**/artifacts/
+
+# ==========================================
+# 7. Model Files
+# ==========================================
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# ==========================================
+# 8. Logs & Temporary Files
+# ==========================================
+*.log
+*.tmp
+*.temp
+
+# ==========================================
+# 9. IDE Settings
+# ==========================================
+.vscode/
+.idea/
+
+# ==========================================
+# 10. Operating System Files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# 11. Build & Distribution
+# ==========================================
+build/
+dist/
+*.egg-info/
+.eggs/
