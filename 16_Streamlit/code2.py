@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("Hello Streamlit-er created by prakash senapati👋")
+st.title("Hello Streamlit-er created by Varnit Singh👋")
 
 st.markdown(
     """
